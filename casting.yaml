@@ -1,0 +1,11 @@
+services:
+  signalforge:
+    image: node:24-alpine
+    command: sh -c "npm install --omit=dev && node server.js"
+    working_dir: /app
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+    volumes:
+      - .:/app

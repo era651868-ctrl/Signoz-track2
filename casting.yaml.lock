@@ -1,0 +1,8 @@
+version: 1
+name: signalforge-command-center
+services:
+  signalforge:
+    image: node:24-alpine
+    command: sh -c "npm install --omit=dev && node server.js"
+    environment:
+      PORT: 3000

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignalForge Command Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">SigNoz Track 2 • Signals & Dashboards</p>
+          <h1>SignalForge Command Center</h1>
+          <p class="hero-copy">
+            An observability control tower for autonomous agents that turns traces, metrics, logs, and alerting into a single, trustworthy decision surface.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button id="simulateBtn">Run incident drill</button>
+          <button id="refreshBtn" class="secondary">Refresh live data</button>
+        </div>
+      </header>
+
+      <section class="grid cards">
+        <article class="card">
+          <p class="card-label">Success rate</p>
+          <h2 id="successRate">--</h2>
+          <span class="muted">Observed across recent agent cycles</span>
+        </article>
+        <article class="card">
+          <p class="card-label">p95 latency</p>
+          <h2 id="p95Latency">-- ms</h2>
+          <span class="muted">SLO-aware decision latency</span>
+        </article>
+        <article class="card">
+          <p class="card-label">Signal confidence</p>
+          <h2 id="signalConfidence">--</h2>
+          <span class="muted">Composite health score for the current run</span>
+        </article>
+        <article class="card">
+          <p class="card-label">Token spend</p>
+          <h2 id="tokenCost">-- USD</h2>
+          <span class="muted">Estimated agent usage cost</span>
+        </article>
+      </section>
+
+      <section class="grid info-grid">
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Operational posture</h3>
+            <p id="scenarioLabel">Current scenario: --</p>
+          </div>
+          <div class="status-pill" id="sloStatus">--</div>
+          <p class="muted">A premium observability layer for agents that must stay trustworthy under load.</p>
+        </article>
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Service breakdown</h3>
+            <p>Relative activity across the workflow layers</p>
+          </div>
+          <ul id="breakdown" class="breakdown"></ul>
+        </article>
+      </section>
+
+      <section class="grid main-grid">
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Live signal timeline</h3>
+            <p>Recent traces and policy decisions</p>
+          </div>
+          <ul id="timeline" class="timeline"></ul>
+        </article>
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Escalation feed</h3>
+            <p>Notable issues from the last few minutes</p>
+          </div>
+          <ul id="alerts" class="alerts"></ul>
+        </article>
+      </section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
