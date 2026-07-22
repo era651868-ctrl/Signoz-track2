@@ -8,6 +8,7 @@ SignalForge is a premium Track 2 hackathon submission for SigNoz that reframes a
 - Technical depth: includes simulated telemetry, a live API, and an OpenTelemetry-ready export path.
 - SigNoz alignment: covers the core ideas of traces, metrics, logs, dashboards, and alerts.
 - UX: the UI is polished and easy to explain in a live demo.
+- Credibility: the experience is framed around practical decisions, tradeoffs, and a real operational story rather than generic AI-sounding language.
 
 ## What is included
 - A live web dashboard for agent health, latency, token spend, and escalations
