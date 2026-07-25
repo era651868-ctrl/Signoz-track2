@@ -4,6 +4,8 @@ SignalForge is a premium Track 2 hackathon submission for SigNoz that reframes a
 
 live Deployment link : https://signoz-track2-production.up.railway.app/
 
+YouTube demo : https://youtube.com/shorts/5ffMjV5UgD0?si=f3mnYJKXeP0t2c2z
+
 ## Why this project is strong for judging
 - Impact: helps teams detect agent degradation before it becomes user-visible.
 - Creativity: presents observability as an executive control tower, not just a dashboard.
