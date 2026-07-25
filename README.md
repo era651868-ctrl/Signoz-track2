@@ -6,6 +6,8 @@ live Deployment link : https://signoz-track2-production.up.railway.app/
 
 YouTube demo : https://youtube.com/shorts/5ffMjV5UgD0?si=f3mnYJKXeP0t2c2z
 
+Blog post : https://dev.to/uzair_43482468fbde1f12452/signalforge-building-a-real-time-agent-control-tower-with-opentelemetry-and-signoz-9h8
+
 ## Why this project is strong for judging
 - Impact: helps teams detect agent degradation before it becomes user-visible.
 - Creativity: presents observability as an executive control tower, not just a dashboard.
